@@ -1,0 +1,8 @@
+{
+  "name": "assets-ui-elements",
+  "description": "Game UI elements (panels, buttons, cursors, badges, frames)",
+  "version": "0.1.0",
+  "category": "elements",
+  "theme": "ui",
+  "assets": []
+}
